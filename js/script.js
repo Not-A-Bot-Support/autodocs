@@ -22168,7 +22168,7 @@ const versions = [
             {
                 title: "Improvements",
                 items: [
-                    "Added <strong>Customer is Not At Home</strong> as an option under the <strong>Resolved</strong> field.",
+                    "Added <strong>Customer is Unresponsive</strong> as an option under the <strong>Resolved</strong> field.",
                     "Removed unnecessary fields for a more efficient workflow.",
                     "Fixed the <strong>Non-Tech Intents</strong> notes output issue where certain fields were not being displayed correctly."
                 ]
