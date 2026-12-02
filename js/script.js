@@ -1356,6 +1356,7 @@ function createIntentBasedForm() {
             ...techOption,
             "No - Customer Declined Further Assistance",
             "No - Customer is Not At Home",
+            "No - Customer is Unresponsive",
             ...disconnectedOption
         ]
     }
@@ -8353,7 +8354,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -8547,7 +8547,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -8713,7 +8712,7 @@ function createIntentBasedForm() {
         }
 
         fields.forEach((field, index) => {
-            if (field.name === "custConcern") {
+            if (field.name === "custAuth") {
                 table.appendChild(createDefinitionRow());
             }
 
@@ -8758,7 +8757,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -8947,7 +8945,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -9222,7 +9219,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -9518,7 +9514,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -9755,7 +9750,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -9996,7 +9990,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -10223,7 +10216,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -10373,7 +10365,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -10531,7 +10522,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -10703,7 +10693,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Customer Authentication", type: "select", name: "custAuth", options: ["", "Failed", "Passed", "NA"] },
             {
                 label: "Request Type", type: "select", name: "requestType", options: [
@@ -10876,7 +10865,7 @@ function createIntentBasedForm() {
         }
 
         fields.forEach((field) => {
-            if (field.name === "custConcern") {
+            if (field.name === "custAuth") {
                 table.appendChild(createDefinitionRow());
             }
 
@@ -10912,7 +10901,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -11147,7 +11135,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -11376,7 +11363,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -11613,7 +11599,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -11808,7 +11793,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -11988,7 +11972,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -12236,7 +12219,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -12493,7 +12475,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -12703,7 +12684,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Actions Taken/ Remarks", type: "textarea", name: "remarks", placeholder: "Please input all actions taken, details/information shared, or any additional remarks to assist the customer. Avoid using generic notations such as “ACK CX”,“PROVIDE EMPATHY”, “CONDUCT VA”, or “CONDUCT BTS”. You may also include any SNOW or E-Solve tickets raised for tool-related issues or latency." },
             { label: "Issue Resolved? (Y/N)", type: "select", name: "issueResolved", options: IR_OPTIONS.issueResolved },
             // Cross-Sell/Upsell
@@ -12798,7 +12778,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Ownership", type: "select", name: "ownership", options: ["", "SOR", "Non-SOR"] },
             { label: "Misapplied Payment due to", type: "select", name: "findings", options: ["", "Wrong Account Number", "Wrong Biller"] },
             {
@@ -12988,7 +12967,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Ownership", type: "select", name: "ownership", options: ["", "SOR", "Non-SOR"] },
             { label: "Payment Channel", type: "select", name: "paymentChannel", options: ["", "BDO", "GCash", "Paymaya", "Others"] },
             { label: "Other Payment Channel", type: "text", name: "otherPaymentChannel" },
@@ -13195,7 +13173,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Personnel Being Reported", type: "select", name: "personnelType", options: [
                     "",
@@ -13353,7 +13330,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -13527,7 +13503,7 @@ function createIntentBasedForm() {
         }
 
         fields.forEach((field, index) => {
-            if (field.name === "custConcern") {
+            if (field.name === "custAuth") {
                 table.appendChild(createDefinitionRow());
             }
 
@@ -13569,7 +13545,6 @@ function createIntentBasedForm() {
                     "Migration"
                 ]
             },
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
                     "",
@@ -13714,7 +13689,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Ownership", type: "select", name: "ownership", options: ["", "SOR", "Non-SOR"] },
             {
                 label: "Customer Authentication", type: "select", name: "custAuth", options: [
@@ -13875,7 +13849,7 @@ function createIntentBasedForm() {
         }
 
         fields.forEach(field => {
-            if (field.name === "custConcern") {
+            if (field.name === "ownership") {
                 table.appendChild(createDefinitionRow());
             }
 
@@ -13905,7 +13879,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Outstanding Balance for", type: "select", name: "subType", options: [
                     "",
@@ -14066,7 +14039,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Refund Inquiry Type", type: "select", name: "subType", options: [
                     "",
@@ -14240,7 +14212,6 @@ function createIntentBasedForm() {
                     ""
                 ]
             },
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             {
                 label: "Ownership", type: "select", name: "ownership", options: [
                     "",
@@ -14725,7 +14696,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Actions Taken/ Remarks", type: "textarea", name: "remarks", placeholder: "Please input all actions taken, details/information shared, or any additional remarks to assist the customer. Avoid using generic notations such as “ACK CX”,“PROVIDE EMPATHY”, “CONDUCT VA”, or “CONDUCT BTS”. You may also include any SNOW or E-Solve tickets raised for tool-related issues or latency." },
         ];
 
@@ -14825,7 +14795,7 @@ function createIntentBasedForm() {
         }
 
         fields.forEach((field, index) => {
-            if (field.name === "custConcern") {
+            if (field.name === "remarks") {
                 table.appendChild(createDefinitionRow());
             }
 
@@ -14859,7 +14829,6 @@ function createIntentBasedForm() {
                 ]
             },
             { label: "Specify Other PLDT Tool", type: "text", name: "otherTool" },
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Actions Taken/ Remarks", type: "textarea", name: "remarks", placeholder: "Please input all actions taken, details/information shared, or any additional remarks to assist the customer. Avoid using generic notations such as “ACK CX”,“PROVIDE EMPATHY”, “CONDUCT VA”, or “CONDUCT BTS”. You may also include any SNOW or E-Solve tickets raised for tool-related issues or latency." },
             { label: "E-Solve/Snow Ticket #", type: "text", name: "eSnowTicketNum" },
         ];
@@ -14994,7 +14963,6 @@ function createIntentBasedForm() {
         const table = document.createElement("table");
 
         const fields = [
-            { label: "Concern", type: "textarea", name: "custConcern", placeholder: "Please input short description of the concern." },
             { label: "Actions Taken/ Remarks", type: "textarea", name: "remarks", placeholder: "Please input all actions taken, details/information shared, or any additional remarks to assist the customer. Avoid using generic notations such as “ACK CX”,“PROVIDE EMPATHY”, “CONDUCT VA”, or “CONDUCT BTS”. You may also include any SNOW or E-Solve tickets raised for tool-related issues or latency." },
             // Endorsement  to TL or SME using this template
             { label: "Telephone Number", type: "text", name: "telNum164" },
@@ -17625,13 +17593,15 @@ function cepCaseNotes(includeSpecialInst = true) {
         if (issueResolvedValue === "Yes")
             actionsTakenParts.push("Resolved");
         else if (issueResolvedValue === "No - Customer is Unresponsive")
-            actionsTakenParts.push("Customer is Unresponsive");
+            actionsTakenParts.push("Customer was Unresponsive");
         else if (issueResolvedValue === "No - Customer is Not At Home")
-            actionsTakenParts.push("Customer is Not At Home");
+            actionsTakenParts.push("Customer was Not At Home");
         else if (issueResolvedValue === "No - Customer Declined Further Assistance")
             actionsTakenParts.push("Customer Declined Further Assistance");
         else if (issueResolvedValue === "No - System Ended Chat")
             actionsTakenParts.push("System Ended Chat");
+        else if (issueResolvedValue === "No - Disconnected Call")
+            actionsTakenParts.push("Disconnected Call");
 
         const facilityValue = document.querySelector('[name="facility"]')?.value || "";
         if (facilityValue === "Copper VDSL")
@@ -18790,7 +18760,9 @@ function nontechNotesButtonHandler(showFloating = true) {
                 seenFields.add(field.name);
 
                 if (field.name === "productsOffered") {
-                    productsOfferedText = (field.label ? `${field.label} ` : "") + value;
+                    if (value !== "Not Applicable" && value.trim() !== "") {
+                        productsOfferedText = (field.label ? `${field.label} ` : "") + value;
+                    }
                 } else if (field.name === "declineReason") {
                     declineReasonText = (field.label ? `${field.label} - ` : "") + value;
                 } else if (field.name === "notEligibleReason") {
@@ -18840,10 +18812,12 @@ function nontechNotesButtonHandler(showFloating = true) {
         const issueResolvedValue = document.querySelector('[name="issueResolved"]')?.value || "";
         const issueResolvedMap = {
             "Yes": "Resolved",
-            "No - Customer is Unresponsive": "Customer is Unresponsive",
             "No - Customer Declined Further Assistance": "Customer Declined Further Assistance",
+            "No - Customer is Not At Home": "Customer was Not At Home",
+            "No - Customer is Unresponsive": "Customer was Unresponsive",
             "No - Customer Ended Chat": "Customer Ended Chat",
-            "No - System Ended Chat": "System Ended Chat"
+            "No - System Ended Chat": "System Ended Chat",
+            "No - Disconnected Call": "Disconnected Call",
         };
 
         if (issueResolvedMap[issueResolvedValue]) {
@@ -19112,11 +19086,15 @@ function nontechNotesButtonHandler(showFloating = true) {
     ];
 
     const reqBasedIntent = [
-        "formReqGoGreen", "formReqUpdateContact", "formReqSrvcRenewal", "formReqTaxAdj", "formReqChgTelUnit", "formReqRelocation", "formReqSpecFeat", "formReqSpeedAddOn", "formReqUfc", "formReqUpgrade", "formReqWireReroute", "formReqInmove", "formReqDDE", "formReqMigration", "formReqMisappPay", "formReqReflectPay", "formReqOcular", "formReqProofOfSub"
+        "formReqAddressMod", "formReqTaxAdj", "formReqChgTelUnit", "formReqRelocation", "formReqSpeedAddOn", "formReqInmove", "formReqMigration", "formReqMisappPay", "formReqReflectPay", "formReqOcular", "formReqProofOfSub", "formReqSupRetAccNum", "formReqSupChangeAccNum"
     ];
 
     const reqBasedReqType = [
-        "formReqAccMgt", "formReqAddressMod", "formReqDisconnection", "formReqDispute", "formReqDowngrade", "formReqReconnect", "formReqRefund", "formReqVAS", "formReqSupRetAccNum", "formReqSupChangeAccNum"
+        "formReqAccMgt", "formReqDisconnection", "formReqWireReroute", "formReqDDE"
+    ];
+
+    const reqBasedIntentAndReqType = [
+        "formReqReconnect", "formReqDispute", "formReqDowngrade", "formReqRefund", "formReqVAS", "formReqSpecFeat", "formReqUfc", "formReqUpgrade"
     ];
 
     const reqBasedOnSelectedIntentCCBO = [
@@ -19284,10 +19262,13 @@ function nontechNotesButtonHandler(showFloating = true) {
 
     // Non-Tech Requests
     else if (reqBasedIntent.includes(vars.selectedIntent)) {
-        concernCopiedText = `${custName}${sfCaseNum}${accountNum}${landlineNum}\nC: ${channel}/${vars.selectedIntentText}${soSrNum}${insertCustConcern(vars.custConcern)}`;
+        concernCopiedText = `${custName}${sfCaseNum}${accountNum}${landlineNum}\nC: ${channel}/${vars.selectedIntentText}${soSrNum}`;
         actionsTakenCopiedText = constructFuseOutput();
     } else if (reqBasedReqType.includes(vars.selectedIntent)) {
-        concernCopiedText = `${custName}${sfCaseNum}${accountNum}${landlineNum}\nC: ${channel}/${vars.requestType}${soSrNum}${insertCustConcern(vars.custConcern)}`;
+        concernCopiedText = `${custName}${sfCaseNum}${accountNum}${landlineNum}\nC: ${channel}/${vars.requestType}${soSrNum}$`;
+        actionsTakenCopiedText = constructFuseOutput();
+    } else if (reqBasedIntentAndReqType.includes(vars.selectedIntent)) {
+        concernCopiedText = `${custName}${sfCaseNum}${accountNum}${landlineNum}\nC: ${channel}/${vars.selectedIntentText} (${vars.requestType})`;
         actionsTakenCopiedText = constructFuseOutput();
     }
 
@@ -21369,7 +21350,7 @@ function saveFormData() {
 
     const nonTechIntents = [
         // Complaint
-        "formReqNonServiceRebate", "formReqReconnection", "formCompMyHomeWeb", "formCompMisappliedPayment", "formCompUnreflectedPayment", "formCompPersonnelIssue",
+        "formReqNonServiceRebate", "formCompMyHomeWeb", "formCompMisappliedPayment", "formCompUnreflectedPayment", "formCompPersonnelIssue",
 
         // Inquiry
         ...inquiryForms,
@@ -22181,6 +22162,19 @@ const upsellingTips = [
 ];
 
 const versions = [
+    {
+        version: "V5.5.021226",
+        updates: [
+            {
+                title: "Improvements",
+                items: [
+                    "Added <strong>Customer is Not At Home</strong> as an option under the <strong>Resolved</strong> field.",
+                    "Removed unnecessary fields for a more efficient workflow.",
+                    "Fixed the <strong>Non-Tech Intents</strong> notes output issue where certain fields were not being displayed correctly."
+                ]
+            },
+        ]
+    },
     {
         version: "V5.5.021126",
         updates: [
